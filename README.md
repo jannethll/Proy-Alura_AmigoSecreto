@@ -1,14 +1,14 @@
 # Proy-Alura_AmigoSecreto
 
 
-# 🎁 Amigo Secreto
+# Amigo Secreto
 
 Aplicación web interactiva para organizar un juego de **Amigo Secreto**, desarrollada con HTML, CSS y JavaScript.  
 Permite añadir participantes, evitar duplicados, sortear de forma aleatoria un amigo secreto y reiniciar el juego fácilmente.
 
 ---
 
-##  Características
+## Características
 - Añadir amigos a una lista.
 - Validación para evitar nombres vacíos o repetidos.
 - Sorteo aleatorio del amigo secreto.
@@ -35,7 +35,7 @@ git clone https://github.com/jannethll/Proy-Alura_AmigoSecreto.git
 
 ---
 
-## 🛠 Tecnologías utilizadas
+## Tecnologías utilizadas
 
 * **HTML5** para la estructura.
 * **CSS3** para estilos y diseño responsivo.
@@ -43,21 +43,21 @@ git clone https://github.com/jannethll/Proy-Alura_AmigoSecreto.git
 
 ---
 
-## 📸 Captura de pantalla
+## Captura de pantalla
 
 <img width="925" height="804" alt="image" src="https://github.com/user-attachments/assets/28af0f29-6337-42aa-b4cd-557e46a3498f" />
 
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto está bajo la licencia MIT.
 Puedes usarlo, modificarlo y distribuirlo libremente.
 
 ---
 
-## 👩‍💻 Autor
+## Autor
 
 **Janneth**
 [GitHub](https://github.com/jannethll)
